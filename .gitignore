@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# ML models (large binaries – regenerate via training)
+backend/models/*.pkl
+backend/models/*.json
+backend/data/*.json
+
+# Environment
+.env
+backend/.env
+
+# Node
+frontend/node_modules/
+frontend/build/
+frontend/.env.local
+frontend/.env.production
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+*.log
